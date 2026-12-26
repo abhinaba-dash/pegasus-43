@@ -1,0 +1,18 @@
+{
+  "photo": {
+    "src": "/pegasus-43-placeholder.svg",
+    "alt": "Nike Pegasus 43 running shoe in black with a white sole, side view",
+    "placeholder": true
+  },
+  "specs": [
+    { "label": "Weight", "value": null },
+    { "label": "Heel-to-toe drop", "value": null },
+    { "label": "Cushioning", "value": null },
+    { "label": "Upper", "value": null }
+  ],
+  "reviews": [
+    { "sample": true, "rating": 5, "title": "Review headline", "text": "A short customer review sits here, two or three lines long, so it can be read in one glance on a phone.", "name": "Customer name", "size": "M 9 / W 10.5" },
+    { "sample": true, "rating": 4, "title": "Review headline", "text": "The size each customer bought is shown under their review, which helps the next person choose.", "name": "Customer name", "size": "M 7.5 / W 9" },
+    { "sample": true, "rating": 3, "title": "Review headline", "text": "Critical reviews get the same space and the same type size as the good ones.", "name": "Customer name", "size": "M 11 / W 12.5" }
+  ]
+}

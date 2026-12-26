@@ -1,0 +1,30 @@
+@import 'tailwindcss';
+
+@theme {
+  --color-ink: #111;
+  --color-soft: #5c5f58;
+  --color-line: #8b8f86;
+  --color-hair: #dfe2da;
+  --color-off: #f1f2ee;
+  --color-volt: #d5ff2e;
+  --color-low: #a82a00;
+  --color-focus: #0050d8;
+
+  /* Fonts already on the phone: nothing to download, so text never reflows. */
+  --font-sans: system-ui, -apple-system, Roboto, 'Segoe UI', sans-serif;
+  --font-display: 'HelveticaNeue-CondensedBlack', 'Avenir Next Condensed', 'sans-serif-condensed', 'Roboto Condensed', 'Arial Narrow', sans-serif;
+}
+
+@layer base {
+  html {
+    color-scheme: light;
+    scroll-padding: 16px 0 8rem;
+  }
+  button {
+    cursor: pointer;
+  }
+  :focus-visible {
+    outline: 3px solid var(--color-focus);
+    outline-offset: 2px;
+  }
+}
