@@ -2,6 +2,8 @@
 
 Built with Next.js and Tailwind CSS.
 
+This is a practice project. It is not affiliated with or endorsed by Nike.
+
 ## Run it on your laptop
 
 Double-click `start.command`. Your browser opens the site by itself.
